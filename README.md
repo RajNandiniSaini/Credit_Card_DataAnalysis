@@ -24,5 +24,11 @@ The objective is to identify meaningful business insights and understand custome
 - High-income customers contributed around 48% of revenue.
 - Overall delinquency rate was approximately 6.1%.
 
+## Acknowledgement
+
+The datasets used in this project were obtained from [https://youtu.be/8XoDVwWdaqI?si=ZK7FCapigJ6UN026]. The dashboard was developed with guidance from the tutorial, with some personal modifications to its design, colours and formatting.
+
+This project helped me strengthen my understanding of Power BI, data visualisation and business insights.
+
 ## Conclusion
 This project helped identify key customer segments, spending patterns and credit risk indicators, along with potential opportunities for improving customer engagement and revenue generation.
